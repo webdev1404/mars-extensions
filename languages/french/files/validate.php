@@ -1,11 +1,12 @@
 <?php
 
 return [
-    'required' => "Le champ '{FIELD}' est requis.",
-    'required.min' => "Le champ '{FIELD}' est requis et doit contenir au moins {MIN} caractères.",
-    'required.max' => "Le champ '{FIELD}' est requis et doit contenir au maximum {MAX} caractères.",
-    'text.min' => "Le champ '{FIELD}' doit contenir au moins {MIN} caractères.",
-    'text.max' => "Le champ '{FIELD}' doit contenir au maximum {MAX} caractères.",
+    'required' => "Le champ '{FIELD}' est obligatoire.",
+    'required.min' => "Le champ '{FIELD}' est obligatoire et doit comporter au moins {MIN} caractères.",
+    'required.max' => "Le champ '{FIELD}' est obligatoire et doit comporter au maximum {MAX} caractères.",
+    'text' => "Le champ '{FIELD}' doit être un texte valide. Il ne peut pas être vide.",
+    'text.min' => "Le champ '{FIELD}' doit comporter au moins {MIN} caractères.",
+    'text.max' => "Le champ '{FIELD}' doit comporter entre {MIN} et {MAX} caractères.",
     'int' => "Le champ '{FIELD}' doit être un nombre valide.",
     'int.min' => "Le champ '{FIELD}' doit être un nombre valide supérieur ou égal à {MIN}.",
     'int.max' => "Le champ '{FIELD}' doit être un nombre valide inférieur ou égal à {MAX}.",
@@ -17,14 +18,14 @@ return [
     'datetime' => "Le champ '{FIELD}' doit être une date et une heure valides au format {FORMAT}.",
     'date' => "Le champ '{FIELD}' doit être une date valide au format {FORMAT}.",
     'time' => "Le champ '{FIELD}' doit être une heure valide au format {FORMAT}.",
-    'email' => "Le champ '{FIELD}' doit être une adresse email valide.",
+    'email' => "Le champ '{FIELD}' doit être une adresse e-mail valide.",
     'url' => "Le champ '{FIELD}' doit être une URL valide.",
     'ip' => "Le champ '{FIELD}' doit être une adresse IP valide.",
     'pattern' => "Le champ '{FIELD}' ne correspond pas au modèle requis.",
-    'unique' => "Le champ '{FIELD}' doit être unique. La valeur existe déjà.",
+    'unique' => "Le champ '{FIELD}' doit être unique. Cette valeur existe déjà.",
     'username' => "Le champ '{FIELD}' doit être un nom d'utilisateur valide.",
-    'username.length' => "Le champ '{FIELD}' doit être un nom d'utilisateur valide. Il doit contenir entre {MIN} et {MAX} caractères.",
-    'username.chars' => "Le champ '{FIELD}' doit être un nom d'utilisateur valide. Il ne peut contenir que des lettres, des chiffres, des points (.), des tirets bas (_) et des tirets (-).",
+    'username.length' => "Le champ '{FIELD}' doit être un nom d'utilisateur valide comportant entre {MIN} et {MAX} caractères.",
+    'username.chars' => "Le champ '{FIELD}' doit être un nom d'utilisateur valide. Il peut uniquement contenir des lettres, des chiffres, des points (.), des traits de soulignement (_) et des tirets (-).",
     'password' => "Le champ '{FIELD}' doit être un mot de passe valide.",
-    'password.length' => "Le champ '{FIELD}' doit être un mot de passe valide. Il doit contenir entre {MIN} et {MAX} caractères."
+    'password.length' => "Le champ '{FIELD}' doit être un mot de passe valide comportant entre {MIN} et {MAX} caractères."
 ];

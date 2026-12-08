@@ -10,19 +10,24 @@
 
     --warning-background: #F9F0C5;
     --warning-color: #8A6D3B;
+
+    --primary-color: #c0392b;
+    --secondary-color: #34495e;
+    --text-color: #222;
+    --background-color: #f7f9fb;
 }
 
 body {
     font-family: Verdana, Arial, sans-serif;
     font-size: 16px;
-    background: #f7f9fb;
+    background: var(--background-color);
     margin: 0;
     padding: 0;
-    color: #222;
+    color: var(--text-color);
 }
 
 header {
-    background: #34495e;
+    background: var(--secondary-color);
     padding: 32px 0 0 0;
     text-align: center;
     box-shadow: 0 2px 8px rgba(0,0,0,0.04);
@@ -38,7 +43,7 @@ header {
 }
 
 nav {
-    background: #c0392b;
+    background: var(--primary-color);
     padding: 0;
 }
 
@@ -181,7 +186,8 @@ input[type="text"],
 input[type="email"],
 input[type="tel"],
 input[type="password"],
-textarea {
+textarea,
+select {
     padding: 10px 12px;
     border: 1px solid #cfd8dc;
     border-radius: 6px;
@@ -203,7 +209,7 @@ textarea {
 
 input[type="submit"],
 button {
-    background: #c0392b;
+    background: var(--primary-color);
     color: #fff;
     border: none;
     border-radius: 6px;
@@ -216,11 +222,11 @@ button {
 
 input[type="submit"]:hover,
 button:hover {
-    background: #a93226;
+    background: var(--secondary-color);
 }
 
 footer {
-    background: #34495e;
+    background: var(--secondary-color);
     color: #fff;
     text-align: center;
     padding: 18px 0 16px 0;
